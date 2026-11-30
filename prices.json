@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T06:36:41-06:00",
+  "checkedAt": "2026-11-30T06:36:05-06:00",
   "items": {
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
@@ -16,7 +16,7 @@
       "target": 65,
       "where": "Fosi Audio",
       "url": "https://fosiaudio.com/products/fosi-audio-k5-pro-mini-stereo-gaming-dac-audio-for-pc",
-      "note": "Code FDBF20 ('Save 20%', Black Friday) is shown, but no price with it. fosiaudioshop.com redirects here. Amazon couldn't be read.",
+      "note": "Code FDBF20 ('Save 20%', Black Friday) is shown, but no price with it, so it isn't counted; 20% off would land under target, so check at checkout. fosiaudioshop.com redirects here. Amazon couldn't be read.",
       "previous": 79.99
     },
     "sihoo": {
@@ -25,7 +25,7 @@
       "target": 130,
       "where": "SIHOO",
       "url": "https://www.sihoo.com/products/m18-ergonomic-chair",
-      "note": "Black (Skate Wheels), regular $289.99. No promo code shown on the product page. Amazon couldn't be read.",
+      "note": "Black (Skate Wheels), regular $289.99. One price shown for all variants; no promo code on the product page. Amazon couldn't be read.",
       "previous": 169.99
     },
     "govee": {
@@ -34,8 +34,8 @@
       "target": 45,
       "where": "Govee",
       "url": "https://us.govee.com/products/govee-rgbicww-light-bar",
-      "note": "On sale, regular $54.99 (up from $34.99 yesterday). Model H6056; Govee's page doesn't state the bar count today, but H6056 is the 2-bar kit. Amazon couldn't be read.",
-      "previous": 34.99
+      "note": "On sale, regular $54.99 ('Lowest Price of the Year'). Model H6056; Govee's page doesn't state the bar count, but H6056 is the 2-bar kit. Amazon couldn't be read.",
+      "previous": 37.99
     }
   }
 }
