@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T06:37:00-06:00",
+  "checkedAt": "2026-12-02T06:35:00-06:00",
   "items": {
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
@@ -16,7 +16,7 @@
       "target": 65,
       "where": "Fosi Audio",
       "url": "https://fosiaudio.com/products/fosi-audio-k5-pro-mini-stereo-gaming-dac-audio-for-pc",
-      "note": "Code FDBF20 ('Save 20%', Black Friday offer) is still shown, but no price with it, so it isn't counted; 20% off would land under target, so check at checkout. Amazon couldn't be read.",
+      "note": "No coupon or promo code shown today (yesterday's FDBF20 Black Friday code is gone). Amazon couldn't be read.",
       "previous": 79.99
     },
     "sihoo": {
@@ -30,12 +30,12 @@
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
-      "price": 34.99,
+      "price": 37.99,
       "target": 45,
       "where": "Govee",
       "url": "https://us.govee.com/products/govee-rgbicww-light-bar",
-      "note": "Regular $54.99, model H6056 (Govee's page doesn't state the bar count; H6056 is the 2-bar kit). Page shows 'Notify Me When Available' instead of Add to cart, so it appears sold out. Amazon couldn't be read.",
-      "previous": 37.99
+      "note": "Back in stock (Add to Cart showing) at $37.99, regular $54.99, model H6056 (Govee's page doesn't state the bar count; H6056 is the 2-bar kit). No promo code shown. Amazon couldn't be read.",
+      "previous": 34.99
     }
   }
 }
