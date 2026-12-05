@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T06:35:00-06:00",
+  "checkedAt": "2026-12-05T06:34:50-06:00",
   "items": {
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
@@ -25,7 +25,7 @@
       "target": 130,
       "where": "SIHOO",
       "url": "https://www.sihoo.com/products/m18-ergonomic-chair",
-      "note": "Black (Skate Wheels) offered, not sold out; one price shown for all variants, regular $289.99. No promo code on the product page. Amazon couldn't be read.",
+      "note": "Black (Skate Wheels) offered; one price shown for all variants, regular $289.99. No promo code on the product page (only a $10-off-first-order newsletter offer, no code). Amazon couldn't be read.",
       "previous": 169.99
     },
     "govee": {
@@ -34,7 +34,7 @@
       "target": 45,
       "where": "Govee",
       "url": "https://us.govee.com/products/govee-rgbicww-light-bar",
-      "note": "In stock (Add to Cart showing), regular $54.99, model H6056 (Govee's page doesn't state the bar count; H6056 is the 2-bar kit). No promo code shown. Amazon couldn't be read.",
+      "note": "Add to Cart showing, regular $54.99, model H6056 (Govee's page doesn't state the bar count; H6056 is the 2-bar kit). Christmas sale banner, no promo code shown. Amazon couldn't be read.",
       "previous": 37.99
     }
   }
