@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-05T06:34:50-06:00",
+  "checkedAt": "2026-12-06T06:35:37-06:00",
   "items": {
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "price": 536.95,
+      "price": 529.95,
       "target": 540,
       "where": "eBay",
       "url": "https://www.ebay.com/itm/406184999028?var=676513989663",
-      "note": "Blue Titanium (only color in stock), Very Good, unlocked, BidAllies (99.4%), Allstate 1-year warranty. The plain listing link shows $708.95; the Blue Titanium link shows $536.95. eBay search pages couldn't be read; no cheaper in-stock matching listing found among listings checked. Next best in stock: $569 from ECOPHONEMARKET (ebay.com/itm/336235554898).",
+      "note": "Blue Titanium, Very Good, unlocked, BidAllies (99.4%), Allstate 1-year warranty, more than 10 available. No promo code (only a store 'save $10 for every 3 items' banner). eBay search pages couldn't be read; no cheaper in-stock matching listing found among listings checked. Next best: $559 from ECOPHONEMARKET (ebay.com/itm/336235554898).",
       "previous": 536.95
     },
     "fosi": {
@@ -25,7 +25,7 @@
       "target": 130,
       "where": "SIHOO",
       "url": "https://www.sihoo.com/products/m18-ergonomic-chair",
-      "note": "Black (Skate Wheels) offered; one price shown for all variants, regular $289.99. No promo code on the product page (only a $10-off-first-order newsletter offer, no code). Amazon couldn't be read.",
+      "note": "Black (Skate Wheels) offered; one price shown for all variants, regular $289.99. No promo code (only a $10-off-first-order newsletter offer, no code). Amazon couldn't be read.",
       "previous": 169.99
     },
     "govee": {
