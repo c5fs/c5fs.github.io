@@ -366,7 +366,7 @@ footer { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line)
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Updated November 29, 2026</div>
+    <div class="eyebrow">Updated December 6, 2026</div>
     <h1>My Christmas List <span class="year">2026</span></h1>
     <p class="intro-note"><b>Heads up:</b> this is just a mega list of options. I don't expect to get all of these items!</p>
   </header>
@@ -410,6 +410,7 @@ const GROUPS = {
   phone:  { name: "New phone", sub: "Replacing my iPhone 11." },
   chair:  { name: "Desk chair", sub: "For my back." },
   lights: { name: "Desk lights", sub: "For my desk corner and behind my monitors." },
+  pc:     { name: "PC storage", sub: "Extra space on my gaming PC for game clips." },
   extras: { name: "Extras", sub: "" },
   maybe:  { name: "Maybe", sub: "Nice to have, or other options I'd also be happy with." }
 };
@@ -442,6 +443,10 @@ const ITEMS = [
   { id: "govee", cat: "lights", tag: "On sale", pick: "Govee RGBICWW Light Bar (Flow Plus)", kind: "Light bars, set of 2", price: 34.99, was: 54.99, status: "Want",
     url: "https://us.govee.com/products/govee-rgbicww-light-bar", site: "govee.com",
     notes: "Black Friday sale: $34.99, down from $54.99 (36% off). Govee calls it the lowest price of the year. No code needed, and no end date is listed. Signing up for Govee's emails takes another $5 off a first order. One set comes with two bars: one for the corner of my desk, one behind my monitors. Does warm and cool white, not just colors. Refurbished set is about $42." },
+
+  { id: "ssd", cat: "pc", tag: "", pick: "WD Blue SN5000 2TB", kind: "NVMe SSD (M.2 2280)", price: 299.99, status: "Want",
+    url: "https://www.amazon.com/dp/B0D7MKYNLX", site: "amazon.com",
+    notes: "For saving my OBS game clips. On Amazon, get the one sold by Amazon or Western Digital, not a third-party seller. The newer WD Blue SN5100 2TB (about $275) works just as well." },
 
   { id: "lumbar", cat: "extras", tag: "", pick: "Lumbar pillow or footrest", kind: "Back support (not needed with the chair)", price: null, status: "Maybe",
     notes: "Cheap add-ons to help my back." },
