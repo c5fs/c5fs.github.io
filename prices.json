@@ -1,41 +1,41 @@
 {
-  "checkedAt": "2026-12-07T06:36:35-06:00",
+  "checkedAt": "2026-12-08T06:35:14-06:00",
   "items": {
-    "iphone-ebay": {
-      "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "price": 529.95,
-      "target": 540,
-      "where": "eBay",
-      "url": "https://www.ebay.com/itm/406184999028",
-      "note": "Very Good, unlocked, BidAllies (99.4%), Allstate 1-year warranty, more than 10 available. White is out of stock; price shown before picking a color. No promo code. eBay search pages couldn't be read. Next best: $543.95 from Supplytronics (ebay.com/itm/305358724241).",
-      "previous": 529.95
-    },
     "fosi": {
       "name": "Fosi Audio K5 Pro amp",
+      "note": "No sale or promo code shown. Amazon couldn't be read.",
+      "previous": 79.99,
       "price": 79.99,
       "target": 65,
-      "where": "Fosi Audio",
       "url": "https://fosiaudio.com/products/fosi-audio-k5-pro-mini-stereo-gaming-dac-audio-for-pc",
-      "note": "No sale or promo code shown. Amazon couldn't be read.",
-      "previous": 79.99
-    },
-    "sihoo": {
-      "name": "SIHOO M18 chair (skate wheels)",
-      "price": 179.99,
-      "target": 130,
-      "where": "SIHOO",
-      "url": "https://www.sihoo.com/products/m18-ergonomic-chair?variant=51435854364888",
-      "note": "Skate-wheel version is $179.99; the standard black one is $169.99. SIHOO's Christmas page lists code XMAS20 for $20 off through Dec 27, but it's unclear if the shown price already includes it. Amazon couldn't be read.",
-      "previous": 169.99
+      "where": "Fosi Audio"
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
+      "note": "Model H6056, regular $54.99, can be added to cart. Page didn't say which color this is; Silver was $37.99 yesterday and Black was out of stock. No promo code shown. Amazon couldn't be read.",
+      "previous": 37.99,
       "price": 37.99,
       "target": 45,
-      "where": "Govee",
-      "url": "https://us.govee.com/products/govee-rgbicww-light-bar?variant=47385203867833",
-      "note": "Silver, in stock, regular $54.99, model H6056 (2-bar kit). Black shows $39.99 and 'Notify Me When Available'. No promo code shown. Amazon couldn't be read.",
-      "previous": 37.99
+      "url": "https://us.govee.com/products/govee-rgbicww-light-bar",
+      "where": "Govee"
+    },
+    "iphone-ebay": {
+      "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
+      "note": "Very Good, unlocked, BidAllies (99.4%), Allstate 1-year warranty, more than 10 available. White is out of stock. No promo code. Next cheapest seen on eBay: $549 for Very Good.",
+      "previous": 529.95,
+      "price": 529.95,
+      "target": 540,
+      "url": "https://www.ebay.com/itm/406184999028",
+      "where": "eBay"
+    },
+    "sihoo": {
+      "name": "SIHOO M18 chair (skate wheels)",
+      "note": "Price from SIHOO's chair collection page, same for every color; today's product page couldn't be read. Code XMAS20 takes $20 off select chairs through Dec 27, but it's unclear if it lowers this price. Amazon couldn't be read.",
+      "previous": 179.99,
+      "price": 189.99,
+      "target": 130,
+      "url": "https://www.sihoo.com/products/m18-ergonomic-chair?variant=51435854364888",
+      "where": "SIHOO"
     }
   }
 }
