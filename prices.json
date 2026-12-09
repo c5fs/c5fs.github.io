@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T06:35:14-06:00",
+  "checkedAt": "2026-12-09T06:35:55-06:00",
   "items": {
     "fosi": {
       "name": "Fosi Audio K5 Pro amp",
@@ -12,16 +12,16 @@
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
-      "note": "Model H6056, regular $54.99, can be added to cart. Page didn't say which color this is; Silver was $37.99 yesterday and Black was out of stock. No promo code shown. Amazon couldn't be read.",
+      "note": "Model H6056, regular $54.99, one price for Silver and Black. Up from $37.99 yesterday but still under target. No promo code shown. Amazon couldn't be read.",
       "previous": 37.99,
-      "price": 37.99,
+      "price": 44.99,
       "target": 45,
-      "url": "https://us.govee.com/products/govee-rgbicww-light-bar",
+      "url": "https://us.govee.com/collections/tv-lights/products/govee-rgbicww-wifi-bluetooth-flow-plus-light-bars",
       "where": "Govee"
     },
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "note": "Very Good, unlocked, BidAllies (99.4%), Allstate 1-year warranty, more than 10 available. White is out of stock. No promo code. Next cheapest seen on eBay: $549 for Very Good.",
+      "note": "Very Good, unlocked, BidAllies (99.4%), Allstate 1-year warranty. Still the cheapest matching listing on eBay today; next cheapest Very Good is $549. A $515 listing is only Good grade, so it's skipped. No promo code.",
       "previous": 529.95,
       "price": 529.95,
       "target": 540,
@@ -30,8 +30,8 @@
     },
     "sihoo": {
       "name": "SIHOO M18 chair (skate wheels)",
-      "note": "Price from SIHOO's chair collection page, same for every color; today's product page couldn't be read. Code XMAS20 takes $20 off select chairs through Dec 27, but it's unclear if it lowers this price. Amazon couldn't be read.",
-      "previous": 179.99,
+      "note": "Black (Skate Wheels) selected, regular $289.99, same price for every color. No promo code shown on the page. Amazon couldn't be read.",
+      "previous": 189.99,
       "price": 189.99,
       "target": 130,
       "url": "https://www.sihoo.com/products/m18-ergonomic-chair?variant=51435854364888",
