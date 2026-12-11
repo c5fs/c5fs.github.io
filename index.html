@@ -350,6 +350,31 @@ h2 {
   min-height: 38px;
 }
 .link:hover { background: var(--pine-soft); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pref-btn {
+  font: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--pine);
+  background: var(--surface);
+  border: 1.5px solid var(--pine);
+  border-radius: 10px;
+  padding: 6px 12px;
+  min-height: 38px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.pref-btn:hover { background: var(--pine-soft); }
+.pref-btn[aria-expanded="true"] { background: var(--pine); border-color: var(--pine); color: var(--bg); }
+.pref-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.prefs { background: var(--pine-soft); border-radius: 10px; padding: 10px 12px; }
+.prefs h3 { font-size: 14px; margin: 0 0 4px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--pine); }
+.prefs dl { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; font-size: 15px; }
+.prefs dt { color: var(--muted); }
+.prefs dd { margin: 0; font-weight: 700; }
+.prefs p { margin: 0; font-size: 15px; color: var(--muted); }
 .empty { color: var(--muted); text-align: center; padding: 24px 0; }
 footer { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
 
@@ -366,7 +391,7 @@ footer { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line)
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Updated December 6, 2026</div>
+    <div class="eyebrow">Updated December 11, 2026</div>
     <h1>My Christmas List <span class="year">2026</span></h1>
     <p class="intro-note"><b>Heads up:</b> this is just a mega list of options. I don't expect to get all of these items!</p>
   </header>
@@ -454,6 +479,22 @@ const ITEMS = [
     notes: "Easy to buy, any amount." }
 ];
 
+// What I want for each listing. The Preferences button on each card shows these.
+// items: [label, what I want] rows. note: shown when there's nothing to pick.
+const PREFS = {
+  "fosi": { note: "Only comes in one version, so there's nothing to pick." },
+  "usb": { note: "No preferences picked yet." },
+  "iphone-ebay": { items: [["Color", "Natural Titanium"]] },
+  "iphone-amazon": { items: [["Color", "Natural Titanium"]] },
+  "sihoo": { items: [["Color", "Black (Skate Wheels) or Black"]] },
+  "branch": { note: "No preferences picked yet." },
+  "govee": { items: [["Color", "Black"]] },
+  "ssd": { note: "No preferences picked yet." },
+  "lumbar": { note: "No preferences picked yet." },
+  "giftcard": { note: "No preferences picked yet." }
+};
+const openPrefs = new Set();
+
 const fmt = n => n.toLocaleString("en-US", { style: "currency", currency: "USD" });
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -492,6 +533,8 @@ function cardHTML(it, showGroup) {
     body += `<div class="returns"><h3>Returns and warranty</h3><ul>${it.returns.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`;
   }
   const link = it.url ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">View on ${esc(it.site)} ↗</a>` : "";
+  const open = openPrefs.has(it.id);
+  const prefBtn = `<button type="button" class="pref-btn" data-prefs="${esc(it.id)}" aria-expanded="${open}" aria-controls="prefs-${esc(it.id)}">Preferences <span aria-hidden="true">${open ? "▴" : "▾"}</span></button>`;
   return `<article class="card ${st}">
     <div class="card-top">
       <div class="meta">${meta}</div>
@@ -499,8 +542,15 @@ function cardHTML(it, showGroup) {
       <p class="pick">${esc(it.pick)}</p>
     </div>
     ${body}
-    ${link}
+    <div class="actions">${link}${prefBtn}</div>
+    <div class="prefs" id="prefs-${esc(it.id)}"${open ? "" : " hidden"}>${prefsHTML(it.id)}</div>
   </article>`;
+}
+
+function prefsHTML(id) {
+  const p = PREFS[id] || {};
+  const rows = (p.items || []).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+  return `<h3>Preferences</h3>` + (rows ? `<dl>${rows}</dl>` : `<p>${esc(p.note || "No preferences picked yet.")}</p>`);
 }
 
 function render() {
@@ -624,6 +674,17 @@ function summary() {
 
 document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => { filter = b.dataset.filter; saveView(); render(); }));
 document.getElementById("sortSel").addEventListener("change", e => { sort = e.target.value; saveView(); render(); });
+document.getElementById("list").addEventListener("click", e => {
+  const b = e.target.closest(".pref-btn");
+  if (!b) return;
+  const id = b.dataset.prefs;
+  const open = b.getAttribute("aria-expanded") !== "true";
+  if (open) openPrefs.add(id); else openPrefs.delete(id);
+  b.setAttribute("aria-expanded", String(open));
+  b.querySelector("span").textContent = open ? "▴" : "▾";
+  const panel = document.getElementById("prefs-" + id);
+  if (panel) panel.hidden = !open;
+});
 
 summary();
 render();
