@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T06:35:33-06:00",
+  "checkedAt": "2026-12-11T14:26:48-06:00",
   "items": {
     "fosi": {
       "name": "Fosi Audio K5 Pro amp",
@@ -12,7 +12,7 @@
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
-      "note": "Model H6056, 2 bars in the box, regular $54.99. Silver shows Sold out; Black stock not confirmed. No promo code shown. Amazon couldn't be read.",
+      "note": "Model H6056, 2 bars in the box, regular $54.99. Page shows Sold out with 'Notify Me When Available', so it may not be buyable right now. No promo code shown. Amazon couldn't be read.",
       "previous": 44.99,
       "price": 44.99,
       "target": 45,
@@ -21,11 +21,11 @@
     },
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "note": "Very Good, unlocked, BidAllies (99.5%), Allstate 1-year warranty. Same as yesterday. Black, Blue and Natural Titanium in stock (10+ available). Couldn't run a fresh eBay search for cheaper matching listings today. No promo code.",
-      "previous": 525.95,
-      "price": 525.95,
+      "note": "Very Good, unlocked (eSIM), seller CellularStream (98.8%), eBay Refurbished 1-year Allstate warranty. Cheaper than the BidAllies listing (406184999028), which is still $525.95. No promo code.",
+      "previous": 519.95,
+      "price": 519.95,
       "target": 540,
-      "url": "https://www.ebay.com/itm/406184999028",
+      "url": "https://www.ebay.com/itm/840204188233",
       "where": "eBay"
     },
     "sihoo": {
