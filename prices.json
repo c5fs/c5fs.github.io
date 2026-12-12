@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-11T14:26:48-06:00",
+  "checkedAt": "2026-12-12T06:36:31-06:00",
   "items": {
     "fosi": {
       "name": "Fosi Audio K5 Pro amp",
-      "note": "Page shows a 'Save 20%' Christmas offer with code CMS20, but no discounted price is displayed, so it isn't counted. Amazon couldn't be read.",
+      "note": "Fosi's page shows a 'Save 20%' Christmas offer with code CMS20, but no discounted price is displayed, so it isn't counted. A price tracker shows Amazon at $69.99 today (seller Hifi Made Fun, deal ends Dec 23), but the Amazon page couldn't be read to confirm it's new, so it isn't counted.",
       "previous": 79.99,
       "price": 79.99,
       "target": 65,
@@ -12,16 +12,16 @@
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
-      "note": "Model H6056, 2 bars in the box, regular $54.99. Page shows Sold out with 'Notify Me When Available', so it may not be buyable right now. No promo code shown. Amazon couldn't be read.",
+      "note": "Model H6056 (comes as 2 bars), sold by Govee US, list $54.99. Amazon page couldn't be read directly; price from price trackers checked this morning. Govee.com is $44.99 but Silver shows Sold out. No promo code.",
       "previous": 44.99,
-      "price": 44.99,
+      "price": 39.99,
       "target": 45,
-      "url": "https://us.govee.com/products/govee-rgbicww-light-bar",
-      "where": "Govee"
+      "url": "https://www.amazon.com/dp/B096WZXKZP",
+      "where": "Amazon"
     },
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "note": "Very Good, unlocked (eSIM), seller CellularStream (98.8%), eBay Refurbished 1-year Allstate warranty. Cheaper than the BidAllies listing (406184999028), which is still $525.95. No promo code.",
+      "note": "Very Good, unlocked, seller CellularStream (98.8%), eBay Refurbished with 1-year Allstate warranty. Listing runs $519.95-$524.95 depending on color. Still cheapest matching; the BidAllies listing (406184999028) is $525.95. No promo code.",
       "previous": 519.95,
       "price": 519.95,
       "target": 540,
@@ -30,7 +30,7 @@
     },
     "sihoo": {
       "name": "SIHOO M18 chair (skate wheels)",
-      "note": "Black (Skate Wheels), regular $289.99, Add to cart active. No promo code shown. Amazon couldn't be read.",
+      "note": "One price for all colors incl. Black (Skate Wheels); regular $289.99. No promo code shown. Amazon couldn't be read.",
       "previous": 189.99,
       "price": 189.99,
       "target": 130,
