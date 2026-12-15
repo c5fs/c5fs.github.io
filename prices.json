@@ -1,27 +1,27 @@
 {
-  "checkedAt": "2026-12-14T06:36:50-06:00",
+  "checkedAt": "2026-12-15T06:36:48-06:00",
   "items": {
     "fosi": {
       "name": "Fosi Audio K5 Pro amp",
-      "note": "Fosi's page shows code CMS20 ('Save 20%' Christmas offer) but no discounted price, so it isn't counted. Price trackers show Amazon at $69.99 (seller Hifi Made Fun, deal ends Dec 23), but that was last checked last night and the Amazon page couldn't be read to confirm it's new, so it isn't counted.",
+      "note": "New, sold by Hifi Made Fun (fulfilled by Amazon). Amazon page can't be read directly; price from TrackPin, checked 1:54 AM CT today. Amazon has been $69.99 since about Dec 7, so the drop is vs. Fosi's own $79.99 yesterday. Fosi.com is $79.99 and shows code CMS20 ('Save 20%') but no discounted price, so the code isn't counted.",
       "previous": 79.99,
-      "price": 79.99,
+      "price": 69.99,
       "target": 65,
-      "url": "https://fosiaudio.com/products/fosi-audio-k5-pro-mini-stereo-gaming-dac-audio-for-pc",
-      "where": "Fosi Audio"
+      "url": "https://www.amazon.com/dp/B0BFHFSX4C",
+      "where": "Amazon"
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
-      "note": "Model H6056 (comes as 2 bars), list $54.99. Amazon page couldn't be read directly; price from a price tracker checked at 2:01 AM ET today. Govee.com is $44.99 but shows Sold out / Notify Me. No promo code.",
+      "note": "Model H6056, 2 bars. Black shows low stock; Silver is sold out. No promo code. Amazon couldn't be confirmed today (trackers last showed $39.99 on Dec 14), so it isn't counted.",
       "previous": 39.99,
-      "price": 39.99,
+      "price": 54.99,
       "target": 45,
-      "url": "https://www.amazon.com/dp/B096WZXKZP",
-      "where": "Amazon"
+      "url": "https://us.govee.com/products/govee-rgbicww-light-bar?variant=47385203835065",
+      "where": "Govee"
     },
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "note": "Very Good, unlocked, seller CellularStream (98.8%), eBay Refurbished with 1-year Allstate warranty. No promo code. The BidAllies listing (406184999028) only returned an older cached copy today, so it couldn't be compared; other matching listings seen today were higher (Breed Products $545.39, loop-mobile $599).",
+      "note": "Very Good, unlocked, seller CellularStream (98.8%), eBay Refurbished with 1-year Allstate warranty. No promo code. The BidAllies listing (406184999028) is $522.95 today (99.5%, Very Good, Allstate warranty).",
       "previous": 519.95,
       "price": 519.95,
       "target": 540,
@@ -30,7 +30,7 @@
     },
     "sihoo": {
       "name": "SIHOO M18 chair (skate wheels)",
-      "note": "Black (Skate Wheels) variant; same price for all colors, regular $289.99. Page doesn't show stock status. No promo code shown. Amazon couldn't be read.",
+      "note": "Black (Skate Wheels) variant, regular $289.99. Page doesn't show stock status. No promo code shown. Amazon's skate-wheel listing couldn't be read.",
       "previous": 189.99,
       "price": 189.99,
       "target": 130,
