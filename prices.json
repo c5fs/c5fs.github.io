@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-15T06:36:48-06:00",
+  "checkedAt": "2026-12-16T06:36:38-06:00",
   "items": {
     "fosi": {
       "name": "Fosi Audio K5 Pro amp",
-      "note": "New, sold by Hifi Made Fun (fulfilled by Amazon). Amazon page can't be read directly; price from TrackPin, checked 1:54 AM CT today. Amazon has been $69.99 since about Dec 7, so the drop is vs. Fosi's own $79.99 yesterday. Fosi.com is $79.99 and shows code CMS20 ('Save 20%') but no discounted price, so the code isn't counted.",
-      "previous": 79.99,
+      "note": "New, sold by Hifi Made Fun; Amazon lists it as a limited-time deal ending Dec 23. Amazon page can't be read directly; price from BasketPrice, verified 5:43 AM CT today. Fosi.com is $79.99 and shows code CMS20 but no price after the code, so it isn't counted.",
+      "previous": 69.99,
       "price": 69.99,
       "target": 65,
       "url": "https://www.amazon.com/dp/B0BFHFSX4C",
@@ -12,20 +12,20 @@
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
-      "note": "Model H6056, 2 bars. Black shows low stock; Silver is sold out. No promo code. Amazon couldn't be confirmed today (trackers last showed $39.99 on Dec 14), so it isn't counted.",
-      "previous": 39.99,
+      "note": "Model H6056, 2 bars. Silver is sold out; the page doesn't show stock for Black. No promo code. Amazon couldn't be confirmed today.",
+      "previous": 54.99,
       "price": 54.99,
       "target": 45,
-      "url": "https://us.govee.com/products/govee-rgbicww-light-bar?variant=47385203835065",
+      "url": "https://us.govee.com/collections/tv-lights/products/govee-rgbicww-wifi-bluetooth-flow-plus-light-bars",
       "where": "Govee"
     },
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "note": "Very Good, unlocked, seller CellularStream (98.8%), eBay Refurbished with 1-year Allstate warranty. No promo code. The BidAllies listing (406184999028) is $522.95 today (99.5%, Very Good, Allstate warranty).",
+      "note": "Very Good, unlocked, seller Supplytronics (99.7%), eBay Refurbished with 1-year Allstate warranty. Page says 'Last one' (Black or Blue). No promo code. eBay only served old copies of the CellularStream listing ($519.95 yesterday) and the BidAllies listing (406184999028), so neither could be confirmed today.",
       "previous": 519.95,
-      "price": 519.95,
+      "price": 538.95,
       "target": 540,
-      "url": "https://www.ebay.com/itm/840204188233",
+      "url": "https://www.ebay.com/itm/305358724241",
       "where": "eBay"
     },
     "sihoo": {
