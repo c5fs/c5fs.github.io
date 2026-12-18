@@ -1,36 +1,36 @@
 {
-  "checkedAt": "2026-12-17T06:36:00-06:00",
+  "checkedAt": "2026-12-18T06:36:29-06:00",
   "items": {
     "fosi": {
       "name": "Fosi Audio K5 Pro amp",
-      "note": "Fosi's store shows $79.99 today. Its page mentions code CMS20 (Save 20%) but shows no price after the code, so it isn't counted. Amazon was $69.99 (deal ending Dec 23) as of yesterday afternoon, but no source confirmed Amazon's price today.",
-      "previous": 69.99,
-      "price": 79.99,
+      "note": "Couldn't confirm today's price: Fosi's store page only loaded as a copy from yesterday ($79.99, code CMS20 shown with no after-code price). Amazon's page can't be read; a tracker last showed $69.99 on Dec 16.",
+      "previous": 79.99,
+      "price": null,
       "target": 65,
       "url": "https://fosiaudio.com/products/fosi-audio-k5-pro-mini-stereo-gaming-dac-audio-for-pc",
       "where": "Fosi Audio"
     },
     "govee": {
       "name": "Govee RGBICWW Light Bar (set of 2)",
-      "note": "Model H6056, 2 bars. Silver is sold out; the page doesn't show stock for Black. No promo code. Amazon was $54.99 as of yesterday evening but couldn't be confirmed today.",
+      "note": "Couldn't confirm today's price: Govee's page only loaded as a copy from yesterday ($54.99, Silver sold out). Amazon was $54.99 as of yesterday evening (Dec 17, 9:53 PM ET) but couldn't be confirmed today.",
       "previous": 54.99,
-      "price": 54.99,
+      "price": null,
       "target": 45,
       "url": "https://us.govee.com/products/govee-rgbicww-wifi-bluetooth-flow-plus-light-bars",
       "where": "Govee"
     },
     "iphone-ebay": {
       "name": "iPhone 15 Pro Max 256GB (eBay Refurbished)",
-      "note": "Very Good, unlocked, seller BidAllies Store (99.5%), eBay Refurbished with 1-year Allstate warranty. No promo code. Other matching listings (CellularStream $519.95, Supplytronics $538.95) only showed older copies today, so they couldn't be confirmed.",
-      "previous": 538.95,
-      "price": 514.95,
+      "note": "Couldn't confirm today's price: eBay listings only loaded as older saved copies (this BidAllies listing's newest copy is from Dec 10, at $525.95). No other matching eBay Refurbished listing could be read fresh today either.",
+      "previous": 514.95,
+      "price": null,
       "target": 540,
       "url": "https://www.ebay.com/itm/406184999028",
       "where": "eBay"
     },
     "sihoo": {
       "name": "SIHOO M18 chair (skate wheels)",
-      "note": "Black (Skate Wheels) variant, in stock, regular $289.99. No promo code shown. Amazon's skate-wheel listing couldn't be read.",
+      "note": "Black (Skate Wheels) variant, sale $189.99 (regular $289.99). No promo code shown. A tracker lists Amazon's M18 \"Upgraded Wheels\" at $169.99, but its date and whether those are skate wheels couldn't be confirmed, so it isn't counted.",
       "previous": 189.99,
       "price": 189.99,
       "target": 130,
